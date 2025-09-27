@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cerravid - Cerrajería y Vidriería</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Navbar (fija arriba con blur) -->
+    <nav class="navbar navbar-expand-lg fixed-top nav-blur">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fa-solid fa-lock me-2"></i>
+                Cerravid
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center ms-lg-3">
+                    <span class="me-3 text-muted d-none d-lg-inline"><i class="fa-solid fa-phone me-1"></i> 33333333</span>
+                    <a href="inicio.html" class="btn btn-primary">Acceder</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+<!-- Hero (reemplaza la sección de bienvenida original) -->
+<section class="hero-section" style="background-image: url('images/fotoinicio.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container text-center">
+        <h1 class="hero-title">Bienvenidos a Cerravid</h1>
+        <p class="hero-subtitle">Soluciones confiables en cerrajería y vidriería.</p>
+
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-3 col-9 m-2 service-card text-center">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h5 class="fw-bold">Seguridad Garantizada</h5>
+                <p class="small">Sistemas y materiales confiables.</p>
+            </div>
+            <div class="col-md-3 col-9 m-2 service-card text-center">
+                <i class="fa-solid fa-clock"></i>
+                <h5 class="fw-bold">Servicio 24/7</h5>
+                <p class="small">Atención de emergencias a cualquier hora.</p>
+            </div>
+            <div class="col-md-3 col-9 m-2 service-card text-center">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h5 class="fw-bold">Trabajo Profesional</h5>
+                <p class="small">Técnicos especializados y equipo certificado.</p>
+            </div>
+        </div>
+
+        <div>
+            <a href="#contacto" class="btn btn-main btn-solicitar">Solicitar Servicio</a>
+            <a href="#servicios" class="btn btn-main btn-ver">Ver Servicios</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Secciones originales (mantengo tu contenido, sólo cambia el hero) -->
+
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Nuestros Servicios</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>Cerrajería</h3>
+                    <ul>
+                        <li>Apertura de puertas (casas y carros)</li>
+                        <li>Cambio de claves y cerraduras</li>
+                        <li>Instalación de chapas de seguridad</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3>Vidriería</h3>
+                    <ul>
+                        <li>Vidrios crudos y templados</li>
+                        <li>Divisiones para baños</li>
+                        <li>Fabricación de espejos a medida</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3>Metalistería</h3>
+                    <ul>
+                        <li>Rejas para ventanas y puertas</li>
+                        <li>Techos de metal personalizados</li>
+                        <li>Cortinas metálicas enrollables</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Destacados (carrusel) -->
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Servicios Destacados</h2>
+            <div id="serviciosCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Imagen 1"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="1"
+                        aria-label="Imagen 2"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="2"
+                        aria-label="Imagen 3"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="3"
+                        aria-label="Imagen 4"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="4"
+                        aria-label="Imagen 5"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="5"
+                        aria-label="Imagen 6"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="6"
+                        aria-label="Imagen 7"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="7"
+                        aria-label="Imagen 8"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="8"
+                        aria-label="Imagen 9"></button>
+                    <button type="button" data-bs-target="#serviciosCarousel" data-bs-slide-to="9"
+                        aria-label="Imagen 10"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/Aperturapuerta.jpg" class="d-block w-100 imagen-carrusel"
+                            alt="Apertura de puertas">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Apertura de Puertas</h5>
+                            <p>Servicio rápido y seguro para casas y vehículos.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Cambiocerradura.jpg" class="d-block w-100 imagen-carrusel"
+                            alt="Cambio de cerraduras">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Cambio de Cerraduras</h5>
+                            <p>Actualizamos tus sistemas de seguridad con tecnología avanzada.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Vidriotemplado.jpg" class="d-block w-100 imagen-carrusel"
+                            alt="Vidrios templados">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Vidrios Templados</h5>
+                            <p>Instalación de vidrios resistentes para proyectos modernos.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Divisionbaño.png" class="d-block w-100 imagen-carrusel"
+                            alt="Divisiones de baño">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Divisiones de Baño</h5>
+                            <p>Diseños elegantes que optimizan tus espacios.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Espejo.JPG" class="d-block w-100 imagen-carrusel" alt="Fabricación de espejos">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Fabricación de Espejos</h5>
+                            <p>Personalizados según tus necesidades y estilo.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Reparacioncerradura.JPG" class="d-block w-100 imagen-carrusel"
+                            alt="Reparación de cerraduras">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Reparación de Cerraduras</h5>
+                            <p>Soluciones eficaces para prolongar la vida útil de tus cerraduras.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="" class="d-block w-100 imagen-carrusel" alt="Instalación de sistemas de seguridad">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Instalación de Sistemas de Seguridad</h5>
+                            <p>Protege tu hogar o negocio con cerraduras de última generación.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Rejasseguridad.JPG" class="d-block w-100 imagen-carrusel" alt="Rejas de seguridad">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Rejas de Seguridad</h5>
+                            <p>Protección y diseño para ventanas o portones.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Techometalico.JPG" class="d-block w-100 imagen-carrusel" alt="Techo metálico">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Techo Metálico</h5>
+                            <p>Durabilidad y resistencia para tus espacios exteriores.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Cortinametalicaenrrollable.JPG" class="d-block w-100 imagen-carrusel"
+                            alt="Cortinas metálicas enrollables">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Cortinas Metálicas Enrollables</h5>
+                            <p>Seguridad y practicidad para negocios y garajes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controles del carrusel -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#serviciosCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#serviciosCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Nuestros Productos</h2>
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Espejo.JPG" class="card-img-top" alt="Espejos">
+                        <div class="card-body">
+                            <h5 class="card-title">Espejos</h5>
+                            <p class="card-text">Fabricamos espejos personalizados para cualquier espacio.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Chapaseguridadproducto.jpeg" class="card-img-top product-img" alt="Chapas de seguridad">
+                        <div class="card-body">
+                            <h5 class="card-title">Chapas de Seguridad</h5>
+                            <p class="card-text">Protección confiable para hogares y negocios.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Divisionbañoproducto.jpeg" class="card-img-top product-img" alt="Divisiones de baño en vidrio templado">
+                        <div class="card-body">
+                            <h5 class="card-title">Divisiones de Baño en Vidrio Templado</h5>
+                            <p class="card-text">Soluciones prácticas y elegantes para tu baño.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Rejaproducto.jpeg" class="card-img-top product-img" alt="Rejas de seguridad">
+                        <div class="card-body">
+                            <h5 class="card-title">Rejas de Seguridad</h5>
+                            <p class="card-text">Protección y diseño para ventanas y puertas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Techometalicoproducto.jpeg" class="card-img-top product-img" alt="Techo metálico">
+                        <div class="card-body">
+                            <h5 class="card-title">Techo Metálico</h5>
+                            <p class="card-text">Durabilidad y resistencia para tus espacios exteriores.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Cortinametalicaproducto.jpeg" class="card-img-top product-img" alt="Cortinas metálicas enrollables">
+                        <div class="card-body">
+                            <h5 class="card-title">Cortinas Metálicas Enrollables</h5>
+                            <p class="card-text">Seguridad y practicidad para negocios y garajes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="GestionProductos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Nuestros servicios realizados</h2>
+            <div id="servicios-realizados" class="row">
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Contáctanos</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Mantente en contacto</h4>
+                    <ul class="list-unstyled">
+                        <li><strong>Teléfono:</strong> 33333333</li>
+                        <li><strong>Correo:</strong> asdasdasd@gmail.com</li>
+                        <li><strong>Dirección:</strong> Mz 3 C9 Mirador de la Estancia, Dosquebradas</li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center">
+                    <h4>Síguenos en redes</h4>
+                    <div>
+                        <a href="#" class="text-primary me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-primary me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-primary me-3"><i class="fab fa-whatsapp fa-2x"></i></a>
+                    </div>
+                    <p class="mt-3">¡Estamos aquí para ayudarte!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 bg-primary text-white">
+        <div class="container text-center">
+            <p>&copy; 2024 Cerravid. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script que ya tenías para servicios realizados -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const serviciosRealizados = JSON.parse(localStorage.getItem('servicios')) || [];
+            const serviciosRealizadosContainer = document.getElementById('servicios-realizados');
+
+            // Verificamos si existen servicios registrados
+            if (serviciosRealizados.length > 0) {
+                serviciosRealizados.forEach(servicio => {
+                    const servicioCard = document.createElement('div');
+                    servicioCard.className = 'col-md-4 mb-4';
+                    servicioCard.innerHTML = `
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">${servicio.nombre}</h5>
+                                <h6 class="card-subtitle mb-2 text-muted">${servicio.categoria}</h6>
+                                <p class="card-text"><strong>Cliente:</strong> ${servicio.cliente}</p>
+                                <p class="card-text"><strong>Número:</strong> ${servicio.numero}</p>
+                                <p class="card-text"><strong>Descripción:</strong> ${servicio.descripcion}</p>
+                            </div>
+                        </div>`;
+                    serviciosRealizadosContainer.appendChild(servicioCard);
+                });
+            } else {
+                serviciosRealizadosContainer.innerHTML = `
+                    <p class="text-center">No hay servicios realizados registrados aún.</p>
+                `;
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
